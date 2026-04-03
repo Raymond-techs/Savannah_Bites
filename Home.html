@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Savannah Bites</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">Savannah Bites</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navMenu">
+<ul class="navbar-nav ms-auto">
+<li><a class="nav-link active" href="Home.html">Home</a></li>
+<li><a class="nav-link" href="About.html">About</a></li>
+<li><a class="nav-link" href="Menu.html">Menu</a></li>
+<li><a class="nav-link" href="Gallery.html">Gallery</a></li>
+<li><a class="nav-link" href="Contact.html">Contact</a></li>
+</ul>
+</ul>
+<button onclick="toggleDark()" class="btn btn-warning ms-3">🌙</button>
+<button onclick="toggleCart()" class="btn btn-light ms-2">Cart</button>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero text-white text-center">
+<div class="container">
+<h1>Delicious African & Continental Cuisine</h1>
+<p class="lead">Taste the best food in Kampala</p>
+<a href="menu.html" class="btn btn-warning">Order Now</a>
+</div>
+</section>
+
+<!-- FEATURES -->
+<div class="container mt-5 text-center">
+<h2 class="fw-bold">Why Choose Us</h2>
+<div class="row mt-4">
+<div class="col-md-4"><h5>Fresh Ingredients</h5></div>
+<div class="col-md-4"><h5>Fast Delivery</h5></div>
+<div class="col-md-4"><h5>Top Chefs</h5></div>
+</div>
+</div>
+
+<!-- FEATURED -->
+<div class="container mt-5">
+<h2 class="text-center">Popular Dishes</h2>
+<div class="row">
+
+<div class="col-md-4">
+<div class="card">
+<img src="images/food1.webp">
+<div class="card-body text-center"><h5>Pizza</h5></div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="images/food2.jpg">
+<div class="card-body text-center"><h5>Pilau</h5></div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="images/food3.jpg">
+<div class="card-body text-center"><h5>Chicken</h5></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- WHATSAPP BUTTON -->
+<a href="https://wa.me/256700000000" class="btn btn-success position-fixed bottom-0 end-0 m-4">
+Order on WhatsApp
+</a>
+
+<!-- CART -->
+<div id="cartBox">
+<h4>Your Order</h4>
+<div id="cartItems"></div>
+<p>Total: UGX <span id="total">0</span></p>
+</div>
+
+<footer class="text-center p-4 mt-5">
+<p>© 2026 Savannah Bites</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>s
